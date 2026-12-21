@@ -1,10 +1,8 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { ExitIntent } from "./ExitIntent";
 import { Footer } from "./Footer";
 import { Header } from "./Header";
-import { StickyCta } from "./StickyCta";
 import { ThemeProvider } from "./ThemeProvider";
 
 export function StudioShell({ children }: { children: React.ReactNode }) {
@@ -17,12 +15,10 @@ export function StudioShell({ children }: { children: React.ReactNode }) {
 
   return (
     <ThemeProvider>
-      <div className="flex min-h-full flex-col pb-20 md:pb-0">
+      <div className="flex min-h-full flex-col">
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
-        <StickyCta />
-        <ExitIntent />
       </div>
     </ThemeProvider>
   );

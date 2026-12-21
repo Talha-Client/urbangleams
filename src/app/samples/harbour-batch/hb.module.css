@@ -504,3 +504,9 @@
   font-family: var(--hb-hand);
   font-size: 1.05rem;
 }
+.wrap{--hb-paper:#f5efe3;--hb-sheet:#fffaf0;--hb-ink:#162b24;--hb-mute:#555d4f;--hb-clay:#9b552e;--hb-sage:#31584a;--hb-line:#d5d2c5;background:var(--hb-paper)}
+.hero{min-height:480px;align-items:center!important;gap:3.5rem;padding:clamp(2rem,7vw,7rem) clamp(1.3rem,6vw,6rem)!important}
+.hero h1{font-size:clamp(3.2rem,7vw,7.2rem);letter-spacing:-.06em;line-height:.9}
+.art{border-radius:12px;overflow:hidden;box-shadow:0 12px 50px #2940331e}
+.swatch{min-height:126px}
+.section{padding-inline:clamp(1.3rem,6vw,6rem)!important}

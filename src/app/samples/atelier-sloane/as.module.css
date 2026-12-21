@@ -341,3 +341,11 @@
   font-size: 2.4rem;
   line-height: 1;
 }
+.wrap{--as-bg:#f4f2ed;--as-ink:#252822;--as-mute:#5c5f50;--as-line:#d8d7cc;--as-accent:#355744}
+.hero{min-height:510px;align-items:center!important;gap:5vw}
+.hero h1{font-size:clamp(3.6rem,9vw,8.5rem);letter-spacing:-.07em;line-height:.88}
+.garment{min-height:420px;background:radial-gradient(ellipse at center,#e9e8dc,#b9bbae);position:relative;overflow:hidden}
+.garment svg{width:min(65%,260px);filter:drop-shadow(12px 18px 9px #34382d2b);transition:transform .3s}
+.garment:hover svg{transform:scale(1.05)}
+.strip{background:#e8e8df}
+@media(max-width:700px){.hero{min-height:0}.garment{min-height:280px}}

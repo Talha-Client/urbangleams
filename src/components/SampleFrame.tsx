@@ -7,7 +7,7 @@ export function SampleFrame({ src, title }: { src: string; title: string }) {
         <span className="h-2 w-2 rounded-full bg-mute/60" />
         <span className="ml-2 truncate text-[10px] text-mute">{src}</span>
       </div>
-      <iframe title={title} src={src} className="h-[340px] w-full bg-paper md:h-[420px]" />
+      <iframe title={title} src={src} loading="lazy" className="h-[340px] w-full bg-paper md:h-[420px]" />
     </div>
   );
 }
