@@ -1,4 +1,4 @@
-# Ads — Urban Gleams
+# Ads — Veyro Studio
 
 Paste-ready copy for Justin. Honest launch pricing. No fake reviews, no fake urgency clocks, no invented stats.
 
@@ -7,7 +7,7 @@ Paste-ready copy for Justin. Honest launch pricing. No fake reviews, no fake urg
 **Phone:** 0494300150  
 **Prices (AUD):** Starter Website $299 · Business Website $499 · Growth Website from $799 · $60/hr outside written scope  
 **Care:** $19 / $39 / $79 a month  
-**Line to keep:** Launch Pricing — Available for a limited time while Urban Gleams builds its initial portfolio.
+**Line to keep:** Launch Pricing — Available for a limited time while Veyro Studio builds its initial portfolio.
 
 ---
 
@@ -22,7 +22,7 @@ Paste-ready copy for Justin. Honest launch pricing. No fake reviews, no fake urg
 5. Clinic site that books
 6. Trade business website
 7. Fast site. Real contact.
-8. Urban Gleams websites
+8. Veyro Studio websites
 9. $499 business website
 10. Skip the $5k agency
 11. Mobile-first local site
@@ -64,7 +64,7 @@ urbangleams.com / pricing
 
 Your site should get the call, not just sit there looking pretty.
 
-I’m Justin. Urban Gleams is me, in Australia. I build custom websites for cafes, salons, clinics, and trades — fast on a phone, with a way to book or enquire.
+I’m Justin. Veyro Studio is me, in Australia. I build custom websites for cafes, salons, clinics, and trades — fast on a phone, with a way to book or enquire.
 
 Launch pricing while I build the first portfolio (not a countdown clock):
 
@@ -102,7 +102,7 @@ Description:
 
 I build websites for cafes, salons, clinics, and trades in Australia.
 
-Launch pricing while Urban Gleams builds its initial portfolio:
+Launch pricing while Veyro Studio builds its initial portfolio:
 
 Starter Website $299  
 Business Website $499  
@@ -120,12 +120,12 @@ The samples on the site are showcase concepts — not client case studies. When 
 
 ## Google Business Profile
 
-Business name: Urban Gleams  
+Business name: Veyro Studio  
 Category: Website designer  
 
 Description (750 characters):
 
-Urban Gleams builds custom websites for local businesses in Australia — cafes, salons, clinics, trades, and restaurants. I’m Justin. If you email or ring, I pick it up.
+Veyro Studio builds custom websites for local businesses in Australia — cafes, salons, clinics, trades, and restaurants. I’m Justin. If you email or ring, I pick it up.
 
 Launch pricing while I build the first portfolio: Starter Website $299 (up to 3 pages), Business Website $499 (up to 6 pages), Growth Website from $799 (up to 12 pages). Work outside a written scope is $60/hour. Optional care from $19/month.
 

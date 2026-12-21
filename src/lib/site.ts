@@ -1,6 +1,6 @@
 export const site = {
-  name: "Urban Gleams",
-  tagline: "A proper website, at a price a local business can pay.",
+  name: "Veyro Studio",
+  tagline: "Custom websites. Exceptional digital experiences.",
   email: "justinbusiness124@gmail.com",
   phone: "0494300150",
   phoneHref: "tel:+61494300150",
@@ -10,7 +10,7 @@ export const site = {
 } as const;
 
 export const launchOffer =
-  "Launch Pricing — Available for a limited time while Urban Gleams builds its initial portfolio.";
+  "Launch Pricing — Available for a limited time while Veyro Studio builds its initial portfolio.";
 
 export const nav = [
   { href: "/work", label: "Work" },

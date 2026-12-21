@@ -1,4 +1,4 @@
-# Urban Gleams
+# Veyro Studio
 
 Custom websites for local businesses. Live: [urbangleams.com](https://urbangleams.com)
 

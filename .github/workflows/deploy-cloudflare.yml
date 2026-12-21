@@ -1,4 +1,4 @@
-name: Deploy Urban Gleams to Cloudflare
+name: Deploy Veyro Studio to Cloudflare
 
 on:
   push:

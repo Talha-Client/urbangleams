@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy",
-  description: "How Urban Gleams handles enquiries and site data.",
+  description: "How Veyro Studio handles enquiries and site data.",
   alternates: { canonical: "/privacy" },
 };
 

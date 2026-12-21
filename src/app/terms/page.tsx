@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Terms",
-  description: "How Urban Gleams jobs are scoped, paid, and handed over.",
+  description: "How Veyro Studio jobs are scoped, paid, and handed over.",
   alternates: { canonical: "/terms" },
 };
 

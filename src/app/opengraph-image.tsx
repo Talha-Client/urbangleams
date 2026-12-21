@@ -18,7 +18,7 @@ export default function Og() {
           padding: 80,
         }}
       >
-        <div style={{ fontSize: 64, fontWeight: 700 }}>Urban Gleams</div>
+        <div style={{ display: "flex", alignItems: "center", gap: 22, fontSize: 72, fontWeight: 700 }}><span style={{ color: "#7ec9b2", fontSize: 88 }}>V</span> Veyro Studio</div>
         <div style={{ fontSize: 28, marginTop: 16, color: "#8b949e" }}>
           Custom websites from $299. justinbusiness124@gmail.com · 0494300150
         </div>

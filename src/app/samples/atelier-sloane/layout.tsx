@@ -18,7 +18,7 @@ const body = Jost({
 
 export const metadata: Metadata = {
   title: "Atelier Sloane (showcase)",
-  description: "Showcase womenswear concept by Urban Gleams. Not a real label.",
+  description: "Showcase womenswear concept by Veyro Studio. Not a real label.",
   robots: { index: false, follow: true },
 };
 

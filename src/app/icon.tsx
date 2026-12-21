@@ -15,11 +15,11 @@ export default function Icon() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          fontSize: 14,
+          fontSize: 23,
           fontWeight: 700,
         }}
       >
-        UG
+        V
       </div>
     ),
     size,

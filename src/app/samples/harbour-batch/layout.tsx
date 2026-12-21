@@ -22,7 +22,7 @@ const hand = Caveat({
 
 export const metadata: Metadata = {
   title: "Harbour Batch (showcase)",
-  description: "Showcase cafe concept by Urban Gleams. Not a real business.",
+  description: "Showcase cafe concept by Veyro Studio. Not a real business.",
   robots: { index: false, follow: true },
 };
 
