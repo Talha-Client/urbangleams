@@ -6,8 +6,8 @@ export default function MakingPage() {
     <section className={styles.section}>
       <h2>Making</h2>
       <p className={styles.note}>
-        Cut in Collingwood. Cloth from mills we can name on a real job. This page is process, not stock “woman laughing
-        with salad.”
+        Carefully considered fabrics and construction. Our design approach focuses on comfort, versatility, and
+        long-lasting style.
       </p>
       <div className={styles.process}>
         <div className={styles.num}>01</div>
@@ -24,7 +24,7 @@ export default function MakingPage() {
             <IconNeedle style={{ width: 20, height: 20 }} />
             Cloth
           </p>
-          <p className={styles.note}>Wool and linen you can feel. On a live site this is where mill names and photos sit.</p>
+          <p className={styles.note}>Wool and linen you can feel. Chosen for softness and easy layering.</p>
         </div>
         <div className={styles.num}>03</div>
         <div>

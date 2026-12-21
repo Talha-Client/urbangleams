@@ -1,2 +1,2 @@
-import { CafeShowcase } from "@/components/AdvancedShowcase";
-export default function HarbourBatchHome(){return <CafeShowcase/>}
+import { CafeLanding } from "@/components/DemoLanding";
+export default function HarbourBatchHome(){return <CafeLanding/>}

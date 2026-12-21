@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import {usePathname} from "next/navigation";
 import styles from "./as.module.css";
 import { IconCoat, IconDress, IconShirt } from "./icons";
 
@@ -14,16 +15,15 @@ const links = [
 
 export function SloaneNav() {
   const [open, setOpen] = useState(false);
+  const path=usePathname();
 
   return (
     <>
       <header className={styles.top}>
-        <Link href="/samples/atelier-sloane" className={styles.brand}>
-          Sloane
-        </Link>
-        <button type="button" className={styles.menuBtn} aria-expanded={open} onClick={() => setOpen(true)}>
-          Index
-        </button>
+        <Link href="/samples/atelier-sloane" className={styles.brand}>ATELIER SLOANE</Link>
+        <nav className={styles.desktopNav} aria-label="Main navigation">{links.map(([href,label])=>{const to=`/samples/atelier-sloane${href}`;return <Link key={label} href={to} aria-current={path===to?"page":undefined}>{label}</Link>})}</nav>
+        <Link className={styles.collectionLink} href="/samples/atelier-sloane/collections">Shop all ↗</Link>
+        <button type="button" className={styles.menuBtn} aria-expanded={open} onClick={()=>setOpen(true)}>Menu ☰</button>
       </header>
       {open ? (
         <div className={styles.overlay} role="dialog" aria-label="Menu">

@@ -1,48 +1,6 @@
+import Image from "next/image";
+import Link from "next/link";
 import styles from "../hb.module.css";
 import { IconPin } from "../icons";
-import { HoursWidget, VisitMap } from "../ui";
-
-export default function VisitPage() {
-  return (
-    <section className={styles.section} style={{ paddingTop: "2rem" }}>
-      <h2>Visit</h2>
-      <p className={styles.lede}>
-        Howard Smith Wharves, Brisbane. If you can see the Story Bridge dead-on, you’re close. Walk in from the
-        boardwalk, not the car park stairs if you’ve got a pram.
-      </p>
-      <div className={styles.grid2} style={{ marginTop: "1.2rem" }}>
-        <HoursWidget />
-        <div className={styles.card}>
-          <p className={styles.iconRow}>
-            <IconPin />
-            <strong>On the ground</strong>
-          </p>
-          <ul className={styles.hours} style={{ marginTop: "0.8rem" }}>
-            <li>
-              <span>Coffee bookings</span>
-              <span>No</span>
-            </li>
-            <li>
-              <span>Prams</span>
-              <span>Yes</span>
-            </li>
-            <li>
-              <span>Dogs</span>
-              <span>Deck only</span>
-            </li>
-            <li>
-              <span>Cards</span>
-              <span>Yes — showcase only</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-      <div style={{ marginTop: "1rem" }}>
-        <VisitMap />
-      </div>
-      <p className={styles.hand} style={{ marginTop: "1rem" }}>
-        Map is a pattern, not Google. A live site would embed the real pin.
-      </p>
-    </section>
-  );
-}
+import { HoursWidget } from "../ui";
+export default function VisitPage(){return <section className={styles.section} style={{paddingTop:"2.5rem"}}><div className={styles.visitHero}><div><h2>Come for a coffee.</h2><p className={styles.lede}>A relaxed riverside café concept in Brisbane. Find a quiet table, enjoy breakfast or pick up your coffee to go.</p><Link className={styles.orderLink} href="/samples/harbour-batch/menu">Explore menu ↗</Link></div><div className={styles.visitPhoto}><Image src="/images/demos/cafe.webp" alt="Illustrative café interior with timber furnishings" fill unoptimized/></div></div><div className={styles.grid2}><HoursWidget/><div className={styles.card}><p className={styles.iconRow}><IconPin/><strong>Good to know</strong></p><ul className={styles.hours}><li><span>Walk-ins</span><span>Welcome</span></li><li><span>Outdoor seating</span><span>Available</span></li><li><span>Takeaway</span><span>Available</span></li><li><span>Typical location</span><span>Brisbane riverside</span></li></ul><p className={styles.lede}>This is a portfolio concept, not a real venue or booking service.</p></div></div></section>}

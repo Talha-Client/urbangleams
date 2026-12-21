@@ -1,23 +1,4 @@
 import Link from "next/link";
-import { site } from "@/lib/site";
-
 export function ShowcaseBar({ name }: { name: string }) {
-  return (
-    <div className="sticky top-0 z-50 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 border-b border-black/10 bg-[#16130f] px-4 py-1.5 text-[11px] text-[#f3eee4]">
-      <span>
-        Showcase by{" "}
-        <Link href="/" className="underline underline-offset-2">
-          Justin Studio
-        </Link>
-        {" — "}
-        {name} is not a real business
-      </span>
-      <a className="underline underline-offset-2" href={`mailto:${site.email}`}>
-        {site.email}
-      </a>
-      <a className="underline underline-offset-2" href={site.phoneHref}>
-        {site.phone}
-      </a>
-    </div>
-  );
+  return <div className="flex items-center justify-between gap-3 bg-[#242420] px-5 py-2 text-[11px] text-[#f3eee4]"><Link href="/" className="font-semibold hover:underline">← Justin Studio</Link><span>{name} · Portfolio concept</span></div>;
 }

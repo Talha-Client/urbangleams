@@ -1,2 +1,2 @@
-import { FashionShowcase } from "@/components/AdvancedShowcase";
-export default function SloaneHome(){return <FashionShowcase/>}
+import { FashionLanding } from "@/components/DemoLanding";
+export default function SloaneHome(){return <FashionLanding/>}

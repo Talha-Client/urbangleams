@@ -349,3 +349,6 @@
 .garment:hover svg{transform:scale(1.05)}
 .strip{background:#e8e8df}
 @media(max-width:700px){.hero{min-height:0}.garment{min-height:280px}}
+
+.wrap{background:#f8f7f4}.top{display:flex;min-height:82px;gap:24px;padding:15px 7.5vw;background:#f8f7f4;border-bottom:1px solid #e3e0d9}.brand{font-size:1.13rem;letter-spacing:.19em;white-space:nowrap;font-weight:600}.desktopNav{display:flex;gap:28px;flex:1;justify-content:center;align-items:center;font-family:var(--font-body),sans-serif;font-size:.87rem}.desktopNav a{border-bottom:1px solid transparent;padding:8px 0}.desktopNav a[aria-current=page]{border-color:#222}.collectionLink{white-space:nowrap;font-size:.84rem;font-weight:600;border-bottom:1px solid currentColor;padding-bottom:4px}.top .menuBtn{display:none}.foot{background:#e8e4dc;padding:30px 5vw!important;text-align:center}
+@media(max-width:760px){.top{min-height:64px;padding:14px 5vw;gap:10px}.desktopNav,.collectionLink{display:none}.top .menuBtn{display:block}.brand{font-size:1rem;letter-spacing:.12em}}

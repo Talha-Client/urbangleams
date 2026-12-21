@@ -19,39 +19,14 @@ export function HarbourShell({ children }: { children: React.ReactNode }) {
 
   return (
     <div className={styles.shell}>
-      <aside className={styles.spine}>
-        <Link href="/samples/harbour-batch" className={styles.spineBrand}>
-          Harbour Batch
-        </Link>
-        <nav className={styles.spineLinks}>
-          {links.map(([href, label]) => {
-            const to = `/samples/harbour-batch${href}`;
-            return (
-              <Link key={label} href={to} data-active={path === to ? "true" : "false"}>
-                {label}
-              </Link>
-            );
-          })}
-        </nav>
-      </aside>
+      <header className={styles.topbar}>
+        <Link href="/samples/harbour-batch" className={styles.brand}>harbour<span>batch.</span></Link>
+        <nav className={styles.desktopNav} aria-label="Main navigation">{links.map(([href,label])=>{const to=`/samples/harbour-batch${href}`;return <Link key={label} href={to} aria-current={path===to?"page":undefined}>{label}</Link>})}</nav>
+        <Link className={styles.orderLink} href="/samples/harbour-batch/menu">Order online ↗</Link>
+        <button type="button" className={styles.menuBtn} aria-expanded={open} onClick={()=>setOpen(v=>!v)}>{open?"Close":"Menu"}</button>
+      </header>
+      {open&&<nav className={styles.drawer}>{links.map(([href,label])=><Link key={label} href={`/samples/harbour-batch${href}`} onClick={()=>setOpen(false)}>{label}</Link>)}</nav>}
       <div className={styles.main}>
-        <div className={styles.topbar}>
-          <Link href="/samples/harbour-batch" className={styles.brand}>
-            Harbour Batch
-          </Link>
-          <button type="button" className={styles.menuBtn} aria-expanded={open} onClick={() => setOpen((v) => !v)}>
-            {open ? "Close" : "Menu"}
-          </button>
-        </div>
-        {open ? (
-          <nav className={styles.drawer}>
-            {links.map(([href, label]) => (
-              <Link key={label} href={`/samples/harbour-batch${href}`} onClick={() => setOpen(false)}>
-                {label}
-              </Link>
-            ))}
-          </nav>
-        ) : null}
         {children}
         <footer className={styles.foot}>
           Howard Smith Wharves, Brisbane · Showcase concept · Not a real cafe
