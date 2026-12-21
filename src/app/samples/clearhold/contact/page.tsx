@@ -1,22 +1,3 @@
+import Link from "next/link";
 import styles from "../ch.module.css";
-import { ClearholdFaq, QuoteTicket } from "../ui";
-
-export default function ContactPage() {
-  return (
-    <section className={styles.section}>
-      <p className={styles.kicker}>Contact</p>
-      <h2>Work emails only</h2>
-      <p className={styles.lede}>
-        A real desk would take a work domain and a callback. This sample does not collect them. Log a ticket if you
-        want to see the UI. For a product site like this: justinbusiness124@gmail.com · 0494300150
-      </p>
-      <div className={styles.grid2} style={{ marginTop: "1rem" }}>
-        <QuoteTicket />
-        <div>
-          <h2>Straight answers</h2>
-          <ClearholdFaq />
-        </div>
-      </div>
-    </section>
-  );
-}
+export default function ContactPage(){return <section className={styles.section}><p className={styles.kicker}>About the concept</p><h2>See your data more clearly.</h2><p className={styles.lede}>Clearhold is a fictional operations dashboard built to demonstrate interactive reporting, search and filtering. It does not collect personal data or connect to live services.</p><Link className={styles.btn} href="/samples/clearhold">Explore the interactive demo →</Link><Link className={styles.btn} href="/#enquiry">Enquire about a custom interface →</Link></section>}

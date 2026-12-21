@@ -18,11 +18,11 @@ export const caseStudies: CaseStudy[] = [
     name: "Harbour Batch",
     city: "Brisbane",
     industry: "Cafe",
-    headline: "A riverside cafe with a printed menu, hours, and a working tray.",
+    headline: "An interactive riverside cafe storefront with a live menu filter and sample order tray.",
     problem:
       "Cafe sites often dump you on Instagram. Hours are wrong. The menu is a photo of a board.",
     built:
-      "A full sample cafe: home, menu, visit, catering. Warm type, readable food, a table request.",
+      "A carousel, menu search, dietary filters, price slider, custom drink options and a working sample order tray.",
     pages: ["Home", "Menu", "Visit", "Catering"],
     note: "Showcase concept. Not a real cafe.",
   },
@@ -31,14 +31,14 @@ export const caseStudies: CaseStudy[] = [
     href: "/samples/clearhold",
     name: "Clearhold",
     city: "Sydney",
-    industry: "Treasury software",
-    headline: "A treasury console: blotter, settlement tabs, sample quote ticket.",
+    industry: "Operations software",
+    headline: "A responsive operations console with interactive charts, filters, and reporting.",
     problem:
-      "A lot of crypto pages look like a nightclub flyer. Serious operators bounce.",
+      "Complex business data needs a clear visual hierarchy and useful filtering.",
     built:
-      "A sample treasury product: what it does, how settlement works, security posture, a real contact path.",
+      "A fictional analytics workspace with period and metric controls, a searchable project table, pagination and CSV exports.",
     pages: ["Home", "Product", "Security", "Contact"],
-    note: "Showcase concept. Not a real company or financial product.",
+    note: "Showcase concept. Not a real company. All data is fictional.",
   },
   {
     slug: "atelier-sloane",
@@ -46,11 +46,11 @@ export const caseStudies: CaseStudy[] = [
     name: "Atelier Sloane",
     city: "Melbourne",
     industry: "Womenswear",
-    headline: "An editorial shop: overlay index, lookbook tabs, studio hold list.",
+    headline: "An editorial concept store with collection filters, favourites and a sample shopping bag.",
     problem:
       "Fashion templates all look the same: grey sans, fake sale countdown, stock models.",
     built:
-      "A sample atelier: collections, the making, the studio visit. Quiet layout, slow scroll.",
+      "A responsive product catalogue with price and size filters, colour selection, quick-view modals, a lookbook carousel and sample checkout.",
     pages: ["Home", "Collections", "Making", "Visit"],
     note: "Showcase concept. Not a real label.",
   },

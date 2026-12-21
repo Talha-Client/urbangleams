@@ -18,7 +18,7 @@ const mono = IBM_Plex_Mono({
 
 export const metadata: Metadata = {
   title: "Clearhold (showcase)",
-  description: "Showcase treasury product concept by Urban Gleams. Not a real company.",
+  description: "Showcase operations analytics concept by Urban Gleams. Not a real company.",
   robots: { index: false, follow: true },
 };
 
