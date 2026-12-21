@@ -7,7 +7,7 @@ export function ShowcaseBar({ name }: { name: string }) {
       <span>
         Showcase by{" "}
         <Link href="/" className="underline underline-offset-2">
-          Veyro Studio
+          Justin Studio
         </Link>
         {" — "}
         {name} is not a real business

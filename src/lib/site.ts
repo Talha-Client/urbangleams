@@ -1,6 +1,6 @@
 export const site = {
-  name: "Veyro Studio",
-  tagline: "Custom websites. Exceptional digital experiences.",
+  name: "Justin Studio",
+  tagline: "Independent web design and development, based in Australia.",
   email: "justinbusiness124@gmail.com",
   phone: "0494300150",
   phoneHref: "tel:+61494300150",
@@ -10,7 +10,7 @@ export const site = {
 } as const;
 
 export const launchOffer =
-  "Launch Pricing — Available for a limited time while Veyro Studio builds its initial portfolio.";
+  "Launch Pricing — Available for a limited time while Justin Studio builds its initial portfolio.";
 
 export const nav = [
   { href: "/work", label: "Work" },

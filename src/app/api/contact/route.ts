@@ -105,7 +105,7 @@ async function sendFormSubmit(to: string, payload: Record<string, string>) {
     headers: {
       "Content-Type": "application/json",
       Accept: "application/json",
-      "User-Agent": "VeyroStudioContact/1.0",
+      "User-Agent": "JustinStudioContact/1.0",
     },
     body: JSON.stringify({
       name: payload.name,
@@ -155,7 +155,7 @@ export async function POST(request: Request) {
 
   const resendKey = await envValue("RESEND_API_KEY");
   const web3Key = await envValue("WEB3FORMS_ACCESS_KEY");
-  const from = (await envValue("CONTACT_FROM")) || "Veyro Studio <onboarding@resend.dev>";
+  const from = (await envValue("CONTACT_FROM")) || "Justin Studio <onboarding@resend.dev>";
   const fallback = parseEmails(await envValue("CONTACT_FALLBACK"))[0] || VERIFIED_INBOX;
   const recipients = unique([...parseEmails(await envValue("CONTACT_TO")), PUBLIC_INBOX, fallback]);
   const subject = `Enquiry from ${name}`;

@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Website prep checklist",
-  description: "Printable checklist before a custom website job with Veyro Studio.",
+  description: "Printable checklist before a custom website job with Justin Studio.",
   alternates: { canonical: "/checklist" },
 };
 

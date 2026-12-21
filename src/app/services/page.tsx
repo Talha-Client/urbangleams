@@ -88,7 +88,7 @@ export default function ServicesPage() {
                 <th className="py-3 pr-3">DIY builder</th>
                 <th className="py-3 pr-3">Theme job</th>
                 <th className="py-3 pr-3">Big agency</th>
-                <th className="py-3">Veyro Studio</th>
+                <th className="py-3">Justin Studio</th>
               </tr>
             </thead>
             <tbody>

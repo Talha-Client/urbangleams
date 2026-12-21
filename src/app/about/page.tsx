@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "I’m Justin. Veyro Studio is me, in Australia. Custom sites so people can find you and get in touch.",
+  description: "I’m Justin. Justin Studio is me, in Australia. Custom sites so people can find you and get in touch.",
   alternates: { canonical: "/about" },
 };
 

@@ -812,7 +812,7 @@ select.field {
   }
 }
 
-/* Veyro Studio: new studio design system */
+/* Justin Studio: new studio design system */
 :root,[data-theme="dark"]{
  --paper:#090b0e;--ink:#f3f5f4;--mute:#a2abae;--accent:#b7f76c;--accent-strong:#d1ff9d;--line:#272d30;--panel:#101417;--soft:#1a2023;--chip:#20272a;--ring:#b7f76c66;--track:#333d39;--ok:#b7f76c;
 }
@@ -823,8 +823,7 @@ select.field {
 .studio-header-inner{max-width:1370px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:26px;padding:16px 5vw}
 .studio-logo{display:inline-flex;align-items:center;gap:11px;font-family:var(--font-display),sans-serif;font-size:24px;font-weight:700;letter-spacing:-.08em;white-space:nowrap;color:var(--ink)}
 .studio-logo>span:last-child>span{color:var(--accent)}
-.logo-mark{width:30px;height:30px;display:block;position:relative;flex:none}
-.logo-mark i{position:absolute;inset:2px;background:var(--accent);clip-path:polygon(0 0,28% 0,55% 61%,86% 0,100% 0,55% 100%);border-radius:2px}.logo-mark i:nth-child(2){inset:2px;opacity:.55;clip-path:polygon(68% 0,100% 0,80% 37%,63% 37%)}
+.logo-mark{width:30px;height:30px;display:grid;place-items:center;flex:none;background:var(--accent);color:#10241e;border-radius:7px;font-family:var(--font-display),sans-serif;font-weight:700;font-size:23px;line-height:1;letter-spacing:0}
 .logo-small{font-size:18px}
 .studio-nav,.header-actions{display:flex;align-items:center;gap:28px}.studio-nav a{font-size:14px;color:var(--mute);font-weight:600;transition:color .2s}.studio-nav a:hover{color:var(--ink)}
 .header-actions{gap:12px}.mobile-menu,.mobile-nav{display:none!important}

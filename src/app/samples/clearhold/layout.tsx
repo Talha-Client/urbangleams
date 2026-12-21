@@ -18,7 +18,7 @@ const mono = IBM_Plex_Mono({
 
 export const metadata: Metadata = {
   title: "Clearhold (showcase)",
-  description: "Showcase operations analytics concept by Veyro Studio. Not a real company.",
+  description: "Showcase operations analytics concept by Justin Studio. Not a real company.",
   robots: { index: false, follow: true },
 };
 

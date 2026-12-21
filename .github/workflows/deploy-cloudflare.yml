@@ -1,4 +1,4 @@
-name: Deploy Veyro Studio to Cloudflare
+name: Deploy Justin Studio to Cloudflare
 
 on:
   push:

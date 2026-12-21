@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PortfolioGrid, PortfolioLab } from "@/components/PortfolioGrid";
 export const metadata: Metadata = {
  title: "Portfolio",
- description: "Interactive website design concepts from Veyro Studio. Browse responsive website demos and see what is possible.",
+ description: "Interactive website design concepts from Justin Studio. Browse responsive website demos and see what is possible.",
  alternates:{canonical:"/work"}
 };
 export default function WorkPage(){
