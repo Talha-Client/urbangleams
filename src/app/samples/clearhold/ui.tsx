@@ -2,13 +2,13 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import styles from "./ch.module.css";
 import { IconDesk, IconKeys, IconLedger, IconShield } from "./icons";
 
 const links = [
   ["", "Overview", IconDesk],
-  ["/product", "Product", IconLedger],
+  ["/product", "Projects", IconLedger],
   ["/security", "Security", IconShield],
   ["/contact", "Contact", IconKeys],
 ] as const;
@@ -16,17 +16,7 @@ const links = [
 export function ClearholdShell({ children }: { children: React.ReactNode }) {
   const path = usePathname();
   const [open, setOpen] = useState(false);
-  const clock = useMemo(
-    () =>
-      new Intl.DateTimeFormat("en-AU", {
-        timeZone: "Australia/Sydney",
-        hour: "2-digit",
-        minute: "2-digit",
-        hour12: false,
-        weekday: "short",
-      }).format(new Date()),
-    [],
-  );
+
 
   return (
     <div className={styles.shell}>
@@ -48,7 +38,7 @@ export function ClearholdShell({ children }: { children: React.ReactNode }) {
         </div>
         <div className={styles.status}>
           <span className={styles.dot} />
-          SYD {clock}
+          Demo workspace
           <br />
           Sample workspace · fictional data
         </div>
@@ -58,7 +48,7 @@ export function ClearholdShell({ children }: { children: React.ReactNode }) {
           <Link href="/samples/clearhold" className={styles.brand}>
             CLEARHOLD
           </Link>
-          <span>Operations · showcase</span>
+          <span>Workspace / {path.endsWith("/product")?"Projects":"Overview"}</span>
           <button type="button" className={styles.menuBtn} aria-expanded={open} onClick={() => setOpen((v) => !v)}>
             {open ? "Close" : "Nav"}
           </button>

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, Jost } from "next/font/google";
 import { ShowcaseBar } from "@/components/ShowcaseBar";
 import styles from "./as.module.css";
-import { SloaneNav } from "./ui";
+import { RetailShell } from "@/components/RetailDemo";
 
 const display = Cormorant_Garamond({
   variable: "--font-as-display",
@@ -26,9 +26,7 @@ export default function SloaneLayout({ children }: { children: React.ReactNode }
   return (
     <div className={`${display.variable} ${body.variable} ${styles.wrap}`}>
       <ShowcaseBar name="Atelier Sloane" />
-      <SloaneNav />
-      {children}
-      <footer className={styles.foot}>Fitzroy · Showcase concept · Not a real label</footer>
+      <RetailShell>{children}</RetailShell>
     </div>
   );
 }

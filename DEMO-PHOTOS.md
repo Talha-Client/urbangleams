@@ -18,3 +18,13 @@ Real Pexels stock photography, locally stored as optimized WebP. Used under the 
 - jacket: https://www.pexels.com/photo/15836762/
 - evening: https://www.pexels.com/photo/7761075/
 - oxford: https://www.pexels.com/photo/4936364/
+
+Additional fashion product photography:
+- blazer: https://www.pexels.com/photo/9514679/
+- tee: https://www.pexels.com/photo/6769350/
+- blacktee: https://www.pexels.com/photo/4066292/
+- denim: https://www.pexels.com/photo/6311576/
+- trousers: https://www.pexels.com/photo/18173600/
+- knit: https://www.pexels.com/photo/7760239/
+- whiteblouse: https://www.pexels.com/photo/4401300/
+- denimjacket: https://www.pexels.com/photo/12093815/

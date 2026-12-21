@@ -1,2 +1,2 @@
-import { CafeShowcase } from "@/components/AdvancedShowcase";
-export default function MenuPage(){return <CafeShowcase/>}
+import {CafeOrder} from "@/components/CafeOrder";
+export default function MenuPage(){return <CafeOrder/>}
