@@ -872,3 +872,15 @@ select.field {
 /* Show more of each real site at a readable desktop viewport. */
 .portfolio-visual{padding:15px 10px 0;aspect-ratio:1.32}.live-screen-viewport iframe{width:300%;height:300%;transform:scale(.3333333333)}.preview-label{opacity:1;background:#111b19ee;top:auto;bottom:12px;right:12px}.portfolio-visual:hover .preview-label{background:#111b19}
 @media(max-width:760px){.portfolio-visual{padding:12px 10px 0}.live-screen-viewport iframe{width:260%;height:260%;transform:scale(.3846153846)}}
+
+/* Offline-safe typography stacks. No font network dependency at build time. */
+:root{
+ --font-body: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+ --font-display: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+ --font-as-display: "Baskerville", "Georgia", serif;
+ --font-as-body: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+ --font-hb-display: "Georgia", "Palatino Linotype", serif;
+ --font-hb-body: "Palatino Linotype", Georgia, serif;
+ --font-ch: "Segoe UI", system-ui, sans-serif;
+ --font-ch-mono: "SFMono-Regular", Consolas, monospace;
+}

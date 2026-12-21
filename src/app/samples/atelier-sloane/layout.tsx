@@ -1,20 +1,7 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Jost } from "next/font/google";
 import { ShowcaseBar } from "@/components/ShowcaseBar";
 import styles from "./as.module.css";
 import { RetailShell } from "@/components/RetailDemo";
-
-const display = Cormorant_Garamond({
-  variable: "--font-as-display",
-  subsets: ["latin"],
-  weight: ["400", "500"],
-});
-
-const body = Jost({
-  variable: "--font-as-body",
-  subsets: ["latin"],
-  weight: ["400", "500"],
-});
 
 export const metadata: Metadata = {
   title: "Atelier Sloane (showcase)",
@@ -24,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function SloaneLayout({ children }: { children: React.ReactNode }) {
   return (
-    <div className={`${display.variable} ${body.variable} ${styles.wrap}`}>
+    <div className={`${styles.wrap}`}>
       <ShowcaseBar name="Atelier Sloane" />
       <RetailShell>{children}</RetailShell>
     </div>

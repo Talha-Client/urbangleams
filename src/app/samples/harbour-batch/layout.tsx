@@ -1,18 +1,7 @@
 import type { Metadata } from "next";
-import { Fraunces, Source_Serif_4 } from "next/font/google";
 import { ShowcaseBar } from "@/components/ShowcaseBar";
 import styles from "./hb.module.css";
 import { HarbourShell } from "./ui";
-
-const display = Fraunces({
-  variable: "--font-hb-display",
-  subsets: ["latin"],
-});
-
-const body = Source_Serif_4({
-  variable: "--font-hb-body",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
   title: "Harbour Batch (showcase)",
@@ -22,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function HarbourLayout({ children }: { children: React.ReactNode }) {
   return (
-    <div className={`${display.variable} ${body.variable} ${styles.wrap}`}>
+    <div className={`${styles.wrap}`}>
       <ShowcaseBar name="Harbour Batch" />
       <HarbourShell>{children}</HarbourShell>
     </div>

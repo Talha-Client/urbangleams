@@ -1,21 +1,8 @@
 import type { Metadata } from "next";
-import { Figtree, Outfit } from "next/font/google";
 import { JsonLd } from "@/components/JsonLd";
 import { StudioShell } from "@/components/StudioShell";
 import { site } from "@/lib/site";
 import "./globals.css";
-
-const body = Figtree({
-  variable: "--font-body",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-});
-
-const display = Outfit({
-  variable: "--font-display",
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-});
 
 const themeBoot = `(function(){try{var t=localStorage.getItem("ug-theme");document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark");}catch(e){document.documentElement.setAttribute("data-theme","dark");}})();`;
 
@@ -50,7 +37,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en-AU"
       data-theme="dark"
       suppressHydrationWarning
-      className={`${body.variable} ${display.variable} h-full`}
+      className="h-full"
     >
       <body className="flex min-h-full flex-col antialiased">
         <script dangerouslySetInnerHTML={{ __html: themeBoot }} />
