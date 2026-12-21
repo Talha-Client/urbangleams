@@ -7,7 +7,7 @@
   --hb-sage: #3f5c4c;
   --hb-ochre: #d4a05a;
   --hb-line: #d8c4a0;
-  --hb-hand: var(--font-hb-hand), "Segoe Script", cursive;
+  --hb-hand: var(--font-hb-display), Georgia, serif;
   min-height: 100vh;
   background:
     radial-gradient(1200px 500px at 10% -10%, rgba(181, 82, 42, 0.12), transparent 50%),
