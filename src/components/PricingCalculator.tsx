@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { RangeSlider } from "./RangeSlider";
 import { SelectMenu } from "./SelectMenu";
 import { Switch } from "./Switch";
@@ -34,6 +34,18 @@ export function PricingCalculator() {
   const [speed, setSpeed] = useState(false);
   const [audit, setAudit] = useState(false);
   const [care, setCare] = useState<CarePlan>("none");
+
+  useEffect(() => {
+    const choose = (e: Event) => {
+      const next = packageTypes.find(item => item.value === (e as CustomEvent).detail);
+      if (!next) return;
+      setPages(next.pages);
+      setBand(bandFromPages(next.pages));
+      setPkg(next.value);
+    };
+    window.addEventListener("ug-package", choose);
+    return () => window.removeEventListener("ug-package", choose);
+  }, []);
 
   const quote = useMemo(
     () =>
@@ -178,7 +190,7 @@ export function PricingCalculator() {
           E-commerce is from $600 and sits on top of the site package. I’ll confirm the number on the call.
         </p>
         <div className="mt-2 flex flex-wrap gap-3">
-          <a className="btn" href={`mailto:${site.email}?subject=Website estimate`}>
+          <a className="btn" href={`mailto:${site.email}?subject=${encodeURIComponent("Website estimate")}&body=${encodeURIComponent(["Hello Justin, I would like to discuss this estimate:", ...lines.map(line => line.label + ": " + formatAud(line.amount)), "Pages: " + pages, "Estimate: " + formatAud(quote.mid), "Monthly care: " + formatAud(quote.care)].join("\n"))}`}>
             Email this through
           </a>
           <a className="btn-line" href={site.phoneHref}>

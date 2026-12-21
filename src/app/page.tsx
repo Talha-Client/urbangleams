@@ -1,174 +1,74 @@
 import Link from "next/link";
-import { CtaBar } from "@/components/CtaBar";
+import { PackageSelect } from "@/components/PackageSelect";
 import { PricingCalculator } from "@/components/PricingCalculator";
-import { SampleFrame } from "@/components/SampleFrame";
-import { aboutShort } from "@/lib/about";
-import { faqs } from "@/lib/faq";
+import { ContactForm } from "@/components/ContactForm";
+import { PortfolioGrid } from "@/components/PortfolioGrid";
+import { StudioMotion } from "@/components/StudioMotion";
 import { packages } from "@/lib/packages";
-import { launchOffer, site } from "@/lib/site";
-import { caseStudies } from "@/lib/work";
+import { site } from "@/lib/site";
 
+const services = [
+  { icon: "✳", name: "Web design & development", description: "A distinctive, responsive website built around your brand, not a recycled template.", detail: "Custom design · Mobile-first · SEO foundations" },
+  { icon: "◎", name: "Digital experiences", description: "Interactive product interfaces, compelling landing pages and purposeful motion.", detail: "UI/UX · Web apps · Animations" },
+  { icon: "⤢", name: "Website redesigns", description: "Turn an outdated or difficult-to-use website into a clean experience that converts interest into enquiries.", detail: "Audits · Performance · Navigation" },
+];
+const questions = [
+  ["How long will my website take?", "Starter projects are usually 3–5 business days, business sites 5–7, and growth projects around 1–2 weeks once content and scope are agreed."],
+  ["Will it work on a phone?", "Yes. Responsive layouts, touch-friendly controls and mobile usability are included in every website package."],
+  ["Are the portfolio websites real client work?", "They are original showcase concepts, clearly labelled as such. They demonstrate design and functionality rather than claiming results for real clients."],
+  ["What happens after launch?", "You can choose an optional care plan or request future updates as needed. The scope and support arrangements are agreed before work begins."],
+  ["Do I need a domain or hosting?", "I can help you work out what you need and connect the website to your domain. Third-party costs are discussed before building."],
+];
 export default function Home() {
-  return (
-    <>
-      <section className="mx-auto max-w-6xl px-5 pb-16 pt-12 md:px-8 md:pt-20">
-        <p className="text-sm text-mute">{site.city} · custom websites</p>
-        <h1 className="rise mt-4 max-w-3xl font-display text-5xl font-semibold leading-[1.05] tracking-tight md:text-6xl">
-          A site that gets you the call, not just the look.
-        </h1>
-        <p className="mt-6 max-w-xl text-lg text-mute">
-          I design and build custom websites for cafes, salons, clinics, and trades.
-          Fast on a phone. Easy to book. Made so people actually get in touch.
-        </p>
-        <div className="mt-8 flex flex-wrap items-center gap-4">
-          <a className="btn" href={`mailto:${site.email}`}>
-            Email {site.email}
-          </a>
-          <a className="btn-line" href={site.phoneHref}>
-            Call {site.phone}
-          </a>
+  return <div className="studio-home">
+    <StudioMotion />
+    <section className="ug-hero ug-wrap">
+      <div className="hero-copy">
+        <div className="hero-label"><span className="live-dot"/> Independent digital studio · Australia</div>
+        <h1>Make your<br/> <span>first impression</span><br/> unforgettable.</h1>
+        <p>Custom websites and digital experiences designed to make your business stand out, feel effortless to use and turn visitors into customers.</p>
+        <div className="hero-actions">
+          <Link href="#enquiry" className="studio-button primary">Start a project</Link>
+          <Link href="#work" className="studio-button secondary">Explore my work</Link>
         </div>
-      </section>
-
-      <section className="border-y border-line bg-panel">
-        <div className="mx-auto max-w-6xl px-5 py-12 md:px-8 md:flex md:items-end md:justify-between md:gap-10">
-          <div className="max-w-xl">
-            <h2 className="font-display text-2xl font-semibold tracking-tight">Who you’re talking to</h2>
-            <p className="mt-3 text-mute">{aboutShort}</p>
-          </div>
-          <Link href="/about" className="mt-4 btn-line md:mt-0">
-            About me
-          </Link>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-6xl px-5 py-16 md:px-8">
-        <div className="flex items-end justify-between gap-4">
-          <div>
-            <h2 className="font-display text-3xl font-semibold tracking-tight">Three sample sites</h2>
-            <p className="mt-2 text-sm text-mute">
-              Click in and browse. Showcase concepts — not real businesses.
-            </p>
-          </div>
-          <Link href="/work" className="hidden text-sm btn-line md:inline-flex">
-            All samples
-          </Link>
-        </div>
-        <div className="mt-10 grid gap-12">
-          {caseStudies.map((study) => (
-            <div key={study.slug}>
-              <SampleFrame src={study.href} title={study.name} />
-              <p className="mt-5 text-sm text-mute">
-                {study.city} · {study.industry} · showcase
-              </p>
-              <h3 className="mt-1 font-display text-2xl font-semibold">{study.name}</h3>
-              <p className="mt-2 text-mute">{study.headline}</p>
-              <Link href={study.href} className="btn mt-4">
-                Browse {study.name}
-              </Link>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="border-y border-line bg-panel">
-        <div className="mx-auto max-w-6xl px-5 py-16 md:px-8">
-          <h2 className="font-display text-3xl font-semibold tracking-tight">What it costs</h2>
-          <p className="mt-2 max-w-xl text-sm font-medium text-accent">{site.tagline}</p>
-          <p className="mt-2 max-w-xl text-mute">
-            AUD. Written scope before you pay. Launch prices while the first portfolio is being built — not a countdown clock.
-          </p>
-          <p className="mt-3 max-w-2xl border border-line bg-soft px-4 py-3 text-sm">{launchOffer}</p>
-          <div className="mt-10 grid gap-4 md:grid-cols-3">
-            {packages.map((pkg) => (
-              <article
-                key={pkg.id}
-                className={`ug-card p-6 ${pkg.featured ? "border-ink" : "border-line"}`}
-              >
-                <div className="flex items-baseline justify-between gap-3">
-                  <h3 className="font-display text-xl font-semibold">{pkg.name}</h3>
-                  <p className="text-lg font-semibold">
-                    {pkg.price}
-                    {pkg.period ?? ""}
-                  </p>
-                </div>
-                {pkg.featured ? <p className="mt-1 text-sm text-accent">Most popular ⭐</p> : null}
-                <p className="mt-1 text-sm text-mute">{pkg.timeline}</p>
-                <p className="mt-4">{pkg.outcome}</p>
-                <Link href="/services" className="mt-5 inline-block text-sm btn-line">
-                  What’s in it
-                </Link>
-              </article>
-            ))}
+        <div className="hero-note">Designed with care. Built for real businesses.</div>
+      </div>
+      <div className="hero-visual" aria-label="Responsive interface design preview">
+        <div className="visual-glow" />
+        <div className="hero-browser">
+          <div className="browser-bar"><span/><span/><span/><div>urban.studio / concept</div></div>
+          <div className="hero-demo">
+            <div className="demo-head"><b>forma<span>studio.</span></b><small>MENU &nbsp; VISIT &nbsp; ABOUT</small></div>
+            <div className="demo-content"><div className="demo-geometry" aria-hidden="true"><i/><i/><i/><i/></div><div className="demo-copy"><small>INDEPENDENT DESIGN STUDIO</small><h2>Built to be different.</h2><span>Explore the work</span></div></div>
           </div>
         </div>
-      </section>
-
-      <section className="mx-auto max-w-6xl px-5 py-16 md:px-8">
-        <p className="ug-kicker">Estimate</p>
-        <h2 className="mt-2 font-display text-3xl font-semibold tracking-tight">Move the controls</h2>
-        <p className="mt-2 max-w-xl text-mute">
-          Live range, not a contract. Email or call when the number looks close.
-        </p>
-        <div className="mt-8">
-          <PricingCalculator />
+        <div className="hero-phone">
+          <div className="phone-notch"/>
+          <div className="phone-brand">forma<span>studio.</span></div>
+          <div className="phone-photo"><i/><i/><i/></div>
+          <h3>Built to be<br/>different.</h3>
+          <div className="phone-btn">Explore work</div>
         </div>
-      </section>
-
-      <section className="mx-auto max-w-6xl px-5 py-16 md:px-8">
-        <h2 className="font-display text-3xl font-semibold tracking-tight">How a job runs</h2>
-        <div className="mt-8 grid gap-8 md:grid-cols-3">
-          <div>
-            <h3 className="font-display text-xl font-semibold">Talk</h3>
-            <p className="mt-2 text-mute">
-              Email or call. What you sell, who walks in, why the current site is quiet.
-            </p>
-          </div>
-          <div>
-            <h3 className="font-display text-xl font-semibold">Build</h3>
-            <p className="mt-2 text-mute">
-              You see real pages, not a moodboard. Copy and layout together.
-            </p>
-          </div>
-          <div>
-            <h3 className="font-display text-xl font-semibold">Live</h3>
-            <p className="mt-2 text-mute">
-              On your domain, with a form that arrives and a number people can tap.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="border-t border-line">
-        <div className="mx-auto max-w-6xl px-5 py-16 md:px-8">
-          <h2 className="font-display text-3xl font-semibold tracking-tight">Questions</h2>
-          <div className="mt-8 grid gap-8 md:grid-cols-2">
-            {faqs.map((item) => (
-              <div key={item.q}>
-                <h3 className="font-display text-xl font-semibold">{item.q}</h3>
-                <p className="mt-2 text-mute">{item.a}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="border-t border-line">
-        <div className="mx-auto max-w-6xl px-5 py-12 md:px-8">
-          <h2 className="font-display text-2xl font-semibold">Need a specific job?</h2>
-          <p className="mt-2 text-sm text-mute">
-            <Link href="/services" className="btn-line">
-              Full pricing
-            </Link>
-            <span className="mx-2">·</span>
-            <Link href="/checklist" className="btn-line">
-              Prep checklist
-            </Link>
-          </p>
-        </div>
-      </section>
-
-      <CtaBar />
-    </>
-  );
+        <div className="visual-caption">Responsive by design <span>Desktop / Mobile</span></div>
+      </div>
+    </section>
+    <div className="capabilities-strip"><div className="ug-wrap"><span>Strategy</span><i>✳</i><span>Design</span><i>✳</i><span>Development</span><i>✳</i><span>Launch & support</span></div></div>
+    <section id="work" className="ug-wrap ug-section">
+      <div className="section-heading"><div><p className="studio-kicker">Selected work</p><h2>See the difference.</h2></div><p>Original concept websites, built to explore different industries and showcase real interactive design.</p></div>
+      <PortfolioGrid />
+      <div className="section-bottom"><Link href="/work" className="studio-button secondary">Explore all concepts</Link></div>
+    </section>
+    <section id="services" className="ug-section ug-tinted">
+      <div className="ug-wrap"><div className="section-heading"><div><p className="studio-kicker">What I do</p><h2>Good design.<br/>Better functionality.</h2></div><p>Everything your customers need, nothing that gets in their way.</p></div>
+      <div className="studio-services">{services.map(s=><article className="service-card" key={s.name}><span className="service-icon" aria-hidden="true">{s.icon}</span><h3>{s.name}</h3><p>{s.description}</p><small>{s.detail}</small></article>)}</div></div>
+    </section>
+    <section id="pricing" className="ug-section ug-wrap">
+      <div className="section-heading"><div><p className="studio-kicker">Transparent pricing · AUD</p><h2>Pick your starting point.</h2></div><p>Clear packages, agreed scope and no surprise costs. Launch pricing while the portfolio grows.</p></div>
+      <div className="studio-pricing">{packages.map(pkg=><article key={pkg.id} className={`price-card ${pkg.featured ? "featured":""}`}><div className="price-head"><h3>{pkg.name}</h3>{pkg.featured && <span>Recommended</span>}</div><div className="price-value">{pkg.price}</div><p className="price-timeline">{pkg.timeline}</p><p>{pkg.summary}</p><ul>{pkg.includes.map(i=><li key={i}><span aria-hidden="true">✓</span>{i}</li>)}</ul><PackageSelect id={pkg.id} featured={pkg.featured} /></article>)}</div>
+      <div id="estimate" className="estimate-shell"><div className="section-heading"><div><p className="studio-kicker">Project estimator</p><h2>Make it yours.</h2></div><p>Choose your pages and features for an instant indicative quote. Final scope is confirmed together.</p></div><PricingCalculator /></div>
+    </section>
+    <section id="about" className="ug-tinted ug-section"><div className="ug-wrap studio-about"><div><p className="studio-kicker">An independent studio</p><h2>Direct communication.<br/>Thoughtful execution.</h2><p>I'm Justin, the developer behind Urban Gleams. I work directly with Australian businesses to make websites that look considered and work properly.</p><Link href="/about" className="studio-button secondary">Get to know the studio</Link></div><div className="process-list">{[["Discover","Define your audience, goals and what your website needs to do."],["Design & build","Shape the visual direction, develop the pages and review together."],["Launch","Test the experience, connect your domain and hand over with support."]].map(([name,description],i)=><div key={name}><span className="process-num">0{i+1}</span><div><h3>{name}</h3><p>{description}</p></div></div>)}</div></div></section>
+    <section className="ug-section ug-wrap faq-section"><div><p className="studio-kicker">FAQs</p><h2>Good to know.</h2></div><div className="faq-list">{questions.map(([q,a])=><details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>)}</div></section>
+    <section id="enquiry" className="ug-section ug-wrap"><div className="enquiry-shell"><div><p className="studio-kicker">Let's talk</p><h2>Ready for a<br/>better website?</h2><p>Tell me about your business and what you need. I'll help you find the right starting point.</p><a href={`mailto:${site.email}`} className="contact-link">{site.email}</a><a href={site.phoneHref} className="contact-link">{site.phone}</a></div><div className="enquiry-form"><ContactForm /></div></div></section>
+  </div>;
 }
