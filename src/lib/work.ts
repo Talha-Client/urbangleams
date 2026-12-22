@@ -41,18 +41,16 @@ export const caseStudies: CaseStudy[] = [
     note: "Showcase concept. Not a real company. All data is fictional.",
   },
   {
-    slug: "atelier-sloane",
-    href: "/samples/atelier-sloane",
-    name: "Atelier Sloane",
-    city: "Melbourne",
-    industry: "Womenswear",
-    headline: "An editorial concept store with collection filters, favourites and a sample shopping bag.",
-    problem:
-      "Fashion templates all look the same: grey sans, fake sale countdown, stock models.",
-    built:
-      "A responsive product catalogue with price and size filters, colour selection, quick-view modals, a lookbook carousel and sample checkout.",
-    pages: ["Home", "Collections", "Making", "Visit"],
-    note: "Showcase concept. Not a real label.",
+    slug: "relay",
+    href: "/samples/relay",
+    name: "Relay Network",
+    city: "Australia",
+    industry: "Distributed systems",
+    headline: "A distributed ledger observability platform with interactive telemetry and a searchable block explorer.",
+    problem: "Complex network data can be difficult to inspect. Operators need a unified view of performance, nodes and records.",
+    built: "A responsive dashboard with simulated live activity, interactive graph controls, region filters, node inspection, block details, pagination, CSV export and light/dark appearances.",
+    pages: ["Overview", "Nodes", "Block explorer", "Activity"],
+    note: "Fictional network demonstration. No real currency, wallet or trading functionality.",
   },
 ];
 
